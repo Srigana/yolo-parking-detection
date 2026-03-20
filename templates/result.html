@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Object Detection Results</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      rel="stylesheet" />
+    <style>
+      .image-container {
+        margin-bottom: 20px;
+      }
+    </style>
+    <style>
+      body {
+        background-color: #82f98e; /* Set a light background color */
+      }
+      .card {
+        margin-top: 100px; /* Center the card vertically */
+      }
+      #imagePreview {
+        max-width: 100%;
+        max-height: 200px;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="my-4">Object Detection Results</h1>
+      <div class="card my-5">
+        <div class="card-body">
+          <p class="card-text">{{result_str}}</p>
+          <!-- <br>
+          <p class="card-text">{{result_str2}}</p> -->
+        </div>
+      </div>
+      <div class="row mt-3">
+        <div class="col-lg-6 col-md-6 col-sm-12">
+          <div class="image-container">
+            <h2>Yolo v5 Result</h2>
+            <img src="{{ image1 }}" alt="Model 1 Result" class="img-fluid" />
+          </div>
+        </div>
+        <!-- Add another col-md-6 for Model 2 if needed -->
+        <div class="col-lg-6 col-md-6 col-sm-12">
+          <div class="image-container">
+            <h2>Yolo v8 Result</h2>
+            <img src="{{ image2 }}" alt="Model 2 Result" class="img-fluid" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
